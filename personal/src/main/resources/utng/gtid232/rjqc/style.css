@@ -1,0 +1,169 @@
+/* ==========================================================================
+   CONFIGURACIÓN GLOBAL
+   ========================================================================== */
+
+.root {
+    -fx-background-color: #00002C;
+}
+
+.label {
+    -fx-text-fill: #FFFFFF;
+}
+
+.primary-color {
+    -fx-background-color: #13123A;
+}
+
+.secondary-color {
+    -fx-background-color: #00002C;
+}
+
+
+/* ==========================================================================
+   CAMPOS DE TEXTO
+   ========================================================================== */
+
+.text-field {
+    -fx-background-color: #1E1E4F;
+    -fx-text-fill: #FFFFFF;
+    -fx-prompt-text-fill: #8A8AB0;
+    -fx-background-radius: 5;
+    -fx-border-color: #3C3D5B;
+    -fx-border-radius: 5;
+    -fx-border-width: 1;
+}
+
+.text-field:focused {
+    -fx-background-color: #242551;
+    -fx-border-color: #FFFFFF;
+}
+
+
+/* ==========================================================================
+   CHOICEBOX (PUESTOS)
+   ========================================================================== */
+
+.custom-choice-box {
+    -fx-background-color: #192041;
+    -fx-background-radius: 5;
+    -fx-border-color: #505a8c;
+    -fx-border-radius: 5;
+}
+
+
+/* Texto del ChoiceBox */
+
+.custom-choice-box .label {
+    -fx-text-fill: white;
+}
+
+
+/* Flecha del ChoiceBox */
+
+.custom-choice-box .arrow-button .arrow {
+    -fx-background-color: white;
+}
+
+
+/* ==========================================================================
+   BOTONES
+   ========================================================================== */
+
+.edit-button {
+    -fx-background-color: #242551;
+    -fx-background-radius: 25;
+    -fx-border-radius: 25;
+    -fx-border-color: #3C3D5B;
+    -fx-border-width: 1;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+    -fx-cursor: hand;
+}
+
+.edit-button:hover {
+    -fx-background-color: #3C3D5B;
+}
+
+.selected-border {
+    -fx-border-color: #FFFFFF;
+    -fx-border-width: 0 0 0 5;
+    -fx-background-color: #1E1E4F;
+}
+
+
+/* ==========================================================================
+   TABLAS
+   ========================================================================== */
+
+.table-view {
+    -fx-background-color: #13123A;
+    -fx-background-radius: 8;
+    -fx-border-color: #3C3D5B;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+}
+
+.table-view .viewport {
+    -fx-background-color: #13123A;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #242551;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-size: 40;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-background-color: #1E1E4F;
+    -fx-text-background-color: #FFFFFF;
+    -fx-border-color: #13123A;
+    -fx-border-width: 0 0 1 0;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #181844;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #3C3D5B;
+}
+
+.table-view .placeholder .label {
+    -fx-text-fill: #8A8AB0;
+}
+
+
+/* ==========================================================================
+   CORRECCIÓN PARA EL MENÚ DESPLEGABLE (POPUP)
+   ========================================================================== */
+
+
+/* Fondo oscuro para el menú que se despliega */
+
+.choice-box .context-menu {
+    -fx-background-color: #192041;
+    -fx-border-color: #505a8c;
+    -fx-border-width: 1;
+}
+
+
+/* Color cuando pasas el ratón sobre una opción */
+
+.choice-box .context-menu .menu-item:focused {
+    -fx-background-color: #242551;
+}
+
+
+/* Color del texto de las opciones */
+
+.choice-box .context-menu .menu-item .label {
+    -fx-text-fill: white;
+}
